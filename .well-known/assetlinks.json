@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "com.hafid.absensi",
+        "sha256_cert_fingerprints": ["6D:DD:CA:8A:23:FE:3B:C1:47:72:3B:51:CB:A2:99:3B:55:C0:E5:B1:BF:91:76:5D:BC:FF:4E:DA:28:DE:A4:7C"]
+      }
+    }]
